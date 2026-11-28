@@ -25,7 +25,7 @@ Consultas preparadas, token CSRF, escape de salida, sesiones con cookie HttpOnly
 1. Instalar XAMPP (Apache, PHP 8.2 y MariaDB) e iniciar Apache y MySQL.
 2. Clonar el repositorio en C:\xampp\htdocs\crypto-sim.
 3. Crear en phpMyAdmin una base de datos llamada crypto_sim con cotejamiento utf8mb4_general_ci.
-4. Importar el archivo database/schema.sql en esa base.
+4. Importar database/schema.sql y luego database/seed.sql.
 5. Copiar config/db.example.php como config/db.php y ajustar usuario, contraseña y nombre de la base de datos.
 6. Crear una cuenta de administrador desde PowerShell: C:\xampp\php\php.exe tools\crear_admin.php "Nombre" correo contraseña
 7. Abrir http://localhost/crypto-sim/public/
