@@ -1,0 +1,20 @@
+# Credenciales
+config/db.php
+.env
+
+# Logs
+*.log
+logs/
+
+# Respaldos de base de datos
+*.sql
+*.sql.gz
+*.bak
+
+# Excepcion: esquema sin datos
+!database/schema.sql
+
+# Sistema y editor
+.vscode/
+Thumbs.db
+desktop.ini
