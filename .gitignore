@@ -13,6 +13,7 @@ logs/
 
 # Excepcion: esquema sin datos
 !database/schema.sql
+!database/seed.sql
 
 # Sistema y editor
 .vscode/
